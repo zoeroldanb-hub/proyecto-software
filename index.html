@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libre de Gluten, Lleno de Felicidad 🧡</title>
+    <link rel="stylesheet" href="estilos2.css">
+    <script src="codigo.js"></script>
+</head>
+<body>
+    <div class="div1">
+        <h1>Libre de gluten, lleno de felicidad 🧡</h1>
+        
+        <form>
+            <p>Nombre: <input type="text" id="nombre" placeholder="Tu nombre" size="15" required></p>
+            <p>Apellido: <input type="text" id="apellido" placeholder="Tu apellido" size="15" required></p>
+            <p>Email: <input type="email" id="email" placeholder="ejemplo@correo.com" size="15" required></p>
+            <p class="aclaracion">* Al ingresar tu mail recibirás notificaciones de nuestros nuevos lanzamientos o nuevas promos.</p>
+            
+            <p>¿De qué zona sos?:
+                <select id="zona">
+                    <option value="1">Zona Sur</option>
+                    <option value="2">Zona Norte</option>
+                </select>
+            </p>
+
+            <p>Tus gustos favoritos:
+                <select id="gusto">
+                    <option value="dulce">Dulce</option>
+                    <option value="salado">Salado</option>
+                </select>
+            </p>
+        </form>
+
+        <button onclick="registrarUsuario()">INGRESAR AL SITIO</button>
+        <button onclick="limpiarRegistro()">LIMPIAR</button>
+        
+        <p id="resultadoSucursal"></p>
+    </div>
+</body>
+</html>
